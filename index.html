@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Anasayfa</title>
+    <link rel="stylesheet" href="pages/style.css">
+    <style>
+        /* HEADER TASARIMI */
+.header {
+    margin-bottom: 18px;
+    background: linear-gradient(135deg, #e8f1ff 0%, #ffffff 50%, #f3f7ff 100%);
+    border-radius: 14px;
+    padding: 18px 22px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    backdrop-filter: blur(4px);
+}
+
+/* İç hizalama */
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* LOGO – tamamen dinamik */
+.site-logo {
+    width: clamp(70px, 12vw, 140px);  
+    /* 70px altına inmez, 140px üzerine çıkmaz, ekran boyutuna göre kendini ayarlar */
+
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;  
+
+    background: #ffffffaa;         /* yarı saydam beyaz arka plan */
+    padding: 10px;                 /* logoya nefes alan boşluk */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    backdrop-filter: blur(6px);    /* Cam efekti */
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover animasyonu */
+.site-logo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Başlık */
+.site-title {
+    font-size: clamp(1.1rem, 2.4vw, 1.8rem);
+    font-weight: 700;
+    color: #0b3b66;
+}
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <!-- logo: assets/images/logo.png olarak kullan -->
+            <img class="site-logo" src="pages/logo.png" alt="Site logosu" loading="lazy">
+            <h1 class="site-title">Takviye Bilgilendirme</h1>
+        </div>
+    </header>
+
+    <nav class="menu-container" role="navigation" aria-label="Ana menü">
+
+        <a class="menu-btn" href="pages/vizyonumuz.html">VİZYONUMUZ</a>
+        <a class="menu-btn" href="pages/neden-eczaneden-satin-almaliyiz.html">NEDEN ECZANEDEN SATIN ALMALIYIZ</a>
+        <a class="menu-btn" href="pages/vitamin-takviyeleri.html">VİTAMİN TAKVİYELERİ</a>
+        <a class="menu-btn" href="pages/mineraller.html">MİNERALLER</a>
+        <a class="menu-btn" href="pages/gida-takviyeleri.html">GIDA TAKVİYELERİ</a>
+        <a class="menu-btn" href="pages/dikkat-edilmesi-gerekenler.html">DİKKAT EDİLMESİ GEREKENLER</a>
+        <a class="menu-btn" href="pages/her-takviye-uygun-degildir.html">HER TAKVİYE HERKESE UYGUN DEĞİLDİR</a>
+        <a class="menu-btn" href="pages/dogru-bilinen-yanlislar.html">DOĞRU BİLİNEN YANLIŞLAR</a>
+        <a class="menu-btn" href="pages/gereksiz-takviye-sonuclari.html">GEREKSİZ TAKVİYE KULLANIMI SONUÇLARI</a>
+        <a class="menu-btn" href="pages/non-farmakolojik-yaklasimlar.html">NON FARMAKOLOJİK YAKLAŞIMLAR</a>
+        <a class="menu-btn" href="pages/ozel-durumlar.html">ÖZEL DURUMLAR</a>
+
+    </nav>
+
+</body>
+</html>

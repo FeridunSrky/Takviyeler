@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitamin Takviyeleri</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f4fafa;
+            color: #333;
+        }
+
+        header {
+            background: #008080;
+            color: white;
+            padding: 35px;
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+        }
+
+        .vitamin-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 40px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+        }
+
+        .vitamin-card img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .vitamin-title {
+            display: flex;
+            align-items: center;
+            font-size: 27px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #008080;
+        }
+
+        .vitamin-title i {
+            margin-right: 10px;
+            font-size: 28px;
+        }
+
+        .vitamin-content {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .warning {
+            background: #fff3cd;
+            padding: 12px;
+            border-left: 5px solid #ffae00;
+            margin-top: 10px;
+            border-radius: 6px;
+        }
+        .vitamin-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;        /* Orantıyı koruyarak kırp */
+            object-position: center;  /* Fotoğrafı tam ortaya hizala */
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+<header>VİTAMİN TAKVİYELERİ</header>
+
+<div class="container">
+
+    <!-- D VİTAMİNİ -->
+    <div class="vitamin-card">
+        <img src="https://images.unsplash.com/photo-1599305445671-265edcd66822?q=80&w=1000&auto=format" width="200" height="200" alt="D Vitamini">
+        
+        <div class="vitamin-title">
+            <i class="fas fa-sun"></i> D VİTAMİNİ
+        </div>
+
+        <div class="vitamin-content">
+            Güneş vitamini olarak bilinen D vitamini; kemik sağlığı, bağışıklık sistemi ve hormon dengesi için gereklidir.  
+            <br><br>
+            Eksiklik belirtileri:
+            <ul>
+                <li>Yorgunluk</li>
+                <li>Kas ve kemik ağrıları</li>
+                <li>Halsizlik ve moral düşüklüğü</li>
+                <li>Sık enfeksiyon</li>
+                <li>Saç dökülmesi</li>
+            </ul>
+            Genelde yetişkinler için <b>1000–2000 IU</b> önerilir; ancak en doğru doz kan tahlili ile belirlenir.
+        </div>
+    </div>
+
+    <!-- C VİTAMİNİ -->
+    <div class="vitamin-card">
+        <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?q=80&w=1000&auto=format" alt="C Vitamini">
+        
+        <div class="vitamin-title">
+            <i class="fas fa-apple-whole"></i> C VİTAMİNİ
+        </div>
+
+        <div class="vitamin-content">
+            Güçlü bir antioksidandır ve bağışıklığı destekler. Cilt, damar ve yara iyileşmesi için kritik öneme sahiptir.
+            <br><br>
+            Eksiklik belirtileri:
+            <ul>
+                <li>Cilt solukluğu</li>
+                <li>Kolay morarma</li>
+                <li>Diş eti hassasiyeti ve kanaması</li>
+                <li>Bağışıklıkta zayıflama</li>
+                <li>Uzamış iyileşme süreleri</li>
+            </ul>
+            Yetişkinler için <b>75–100 mg</b> yeterlidir; takviyeler genelde <b>500–1000 mg</b> içerir. Aç veya tok alınabilir.
+            
+            <div class="warning">
+                <b>Not:</b> Vegan ve vejetaryen bireylerde eksiklik sık görülür. 50 yaş üzeri kişilerde emilim azalabilir.
+            </div>
+        </div>
+    </div>
+
+    <!-- B12 VİTAMİNİ -->
+    <div class="vitamin-card">
+        <img src="https://images.unsplash.com/photo-1589884629108-7b94f74d88a2?q=80&w=1000&auto=format" alt="B12 Vitamini">
+        
+        <div class="vitamin-title">
+            <i class="fas fa-brain"></i> B12 VİTAMİNİ
+        </div>
+
+        <div class="vitamin-content">
+            Sinir sistemi ve kansızlık açısından kritik bir vitamindir.  
+            <br><br>
+            Günlük takviyelerde genellikle <b>500–1000 mcg</b> bulunur; doğru doz kişiye göre değişir.
+        </div>
+    </div>
+
+    <!-- B5 VİTAMİNİ -->
+    <div class="vitamin-card">
+        <img src="https://images.unsplash.com/photo-1579154208200-401ed6f2f9c3?q=80&w=1000&auto=format" alt="B5 Vitamini">
+        
+        <div class="vitamin-title">
+            <i class="fas fa-mortar-pestle"></i> B5 VİTAMİNİ (Pantotenik Asit)
+        </div>
+
+        <div class="vitamin-content">
+            Enerji metabolizmasını destekler, hormon oluşumu ve cilt sağlığında görev alır.
+            <br><br>
+            Uygundur:
+            <ul>
+                <li>Enerji düşüklüğü yaşayanlar</li>
+                <li>Cilt bariyerini güçlendirmek isteyenler</li>
+                <li>Stres yönetimi ihtiyacı olanlar</li>
+            </ul>
+
+            Yüksek dozda mide rahatsızlığı yapabilir.  
+            <br>
+            Multivitaminlerle birlikte alınabilir, toksisite riski düşüktür.
+        </div>
+    </div>
+
+    <!-- B6 VİTAMİNİ -->
+    <div class="vitamin-card">
+        <img src="https://images.unsplash.com/photo-1584302179601-ec3f0dd21a9c?q=80&w=1000&auto=format" alt="B6 Vitamini">
+        
+        <div class="vitamin-title">
+            <i class="fas fa-dna"></i> B6 VİTAMİNİ (Piridoksin)
+        </div>
+
+        <div class="vitamin-content">
+            Sinir sistemi, bağışıklık ve aminoasit metabolizması için önemlidir.  
+            <br><br>
+            Önerilir:
+            <ul>
+                <li>PMS yaşayan kadınlar</li>
+                <li>Sinir sistemi desteği isteyenler</li>
+                <li>Homosistein yüksekliği olup B12–folat kullananlar</li>
+            </ul>
+
+            <div class="warning">
+                <b>Dikkat:</b> 100 mg üzeri uzun süre kullanılırsa sinir hasarı riski taşır.  
+                Gebe ve emzirenler sadece doktor kontrolünde kullanmalıdır.
+                <br>
+                L-Dopa ile etkileşim gösterebilir.
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
